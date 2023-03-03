@@ -4,21 +4,21 @@ In the example below, we'll walk through the process of patching the vanilla com
 
 # Prerequisites
 
-## Step 1: Download the quest resource plugin.
+## Download the quest resource plugin.
 Navigate to the **Miscellaneous Files** section and download the *Munitions Mod Author Resources* file.
 
 # Patch process
 ## Step 2: Load all necessary plugins in FO4Edit.
 
-## Step 3: Copy the target weapon record as an override into a new plugin.
+## Copy the target weapon record as an override into a new plugin.
 
-## Step 4: Add Munitions as a master to the new plugin.
+## Add Munitions as a master to the new plugin.
 
-## Step 5: Sort masters to ensure the load order is correct.
+## Sort masters to ensure the load order is correct.
 
-## Step 6: Change the weapon's Ammo and NPC Add Ammo List properties.
+## Change the weapon's Ammo and NPC Add Ammo List properties.
 
-## Step 7: Copy the corresponding ammo injection quest as a new record into your plugin.
+## Copy the corresponding ammo injection quest as a new record into your plugin.
 
 # Verify and test
-## Step 8: Save and test!
+## In-game verification
