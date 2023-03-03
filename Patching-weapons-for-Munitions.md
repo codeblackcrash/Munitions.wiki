@@ -3,6 +3,7 @@ Munitions was designed from the ground up to be easy-to-use for players and mod 
 In the example below, we'll walk through the process of patching the vanilla combat rifle to use Munitions' .223 caliber ammo. **You will need FO4Edit to do this.**
 
 # Step 1: Download the quest resource plugin.
+Navigate to the **Miscellaneous Files** section and download the *Munitions Mod Author Resources* file.
 
 # Step 2: Load all necessary plugins in FO4Edit.
 
