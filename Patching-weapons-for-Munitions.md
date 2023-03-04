@@ -5,7 +5,7 @@ In the example below, we'll walk through the process of patching the vanilla com
 # Prerequisites
 
 ## Download the quest resource plugin
-Navigate to the **Miscellaneous Files** section and download the *Munitions Mod Author Resources* file. This file contains a small utility plugin called **Munitions Injection Quest Resource.esp** which we will use in the step-by-step process steps.
+Navigate to the **Miscellaneous Files** section and download the *Munitions Mod Author Resources* file. This file contains a small utility plugin called **Munitions Injection Quest Resource.esp** which we will use in the step-by-step walkthrough below.
 
 # Patch process
 ## Load all necessary plugins in FO4Edit
