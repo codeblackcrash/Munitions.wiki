@@ -1,1 +1,1 @@
-Welcome to the Munitions wiki!
+Welcome to the Munitions wiki! This is where you can find detailed documentation about Munitions updates, step-by-step guides for mod authors, and technical deep dives into how the mod works.
